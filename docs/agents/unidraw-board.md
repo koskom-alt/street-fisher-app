@@ -34,5 +34,5 @@
 | Модерация | `docs/product/domain-model.md`, раздел «Модерация» |
 | Glossary | `GLOSSARY.md` (термины), `docs/product/domain-model.md` (атрибуты) |
 | Architecture | `docs/architecture.md` |
-| Plan | `docs/roadmap.md` |
+| Plan | GitHub Issues: карта `wayfinder:map` и дочерние тикеты (см. `docs/roadmap.md`) |
 | розовые стикеры и TODO | `docs/open-questions.md` |
