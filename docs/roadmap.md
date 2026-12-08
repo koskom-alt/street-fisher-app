@@ -17,5 +17,5 @@
 
 План ведётся в GitHub Issues, а не здесь: статусы и зависимости шагов живут только там. Как с ним работать, описано в `docs/agents/issue-tracker.md`, раздел «Wayfinding operations».
 
-- Текущая карта: [#1 «v0: выбрать стек MobileApp и Backend»](https://github.com/koskom-alt/street-fisher-app/issues/1). Ветки MobileApp и Backend независимы.
+- Текущая карта: [#1 «v0: выбрать стек MobileApp и Backend»](https://github.com/koskom-alt/street-fisher-app/issues/1). Сначала фиксируется стек MobileApp (пока только PWA), потом начинается ветка Backend.
 - Реализация версий 1–3 ещё не расписана (Q-19). Каждая версия получит свою карту.
